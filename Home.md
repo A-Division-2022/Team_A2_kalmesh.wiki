@@ -1,9 +1,9 @@
 
 TEAM 2
 
-|Sl.no|NAME|ROLL NO.|BRANCH|ADDRESS|HOBBIES|CONTACT NO.|PHOTOGRAPH|
+|SI.no|NAME|ROLL NO.|BRANCH|ADDRESS|HOBBIES|CONTACT NO.|PHOTOGRAPH|
 |-----|----|--------|------|-------|-------|-----------|----------|
-|1|KALMESH R P|106|MECHANICAL ENGINEERING|AMATUR TQ;BAILHONGAL DIST;BELGAVI 5911O2|SPORTS|6360782711|![image](https://user-images.githubusercontent.com/120018314/206888243-b4c84c50-282f-4dac-af62-622f332450ab.png)|
-|2 |     |      |      |       |       |       |   |
-|3|   |    |    |     |     |     |     |
-|4  |     |     |      |     |    |    |      |
+|1|KALMESH R P|106|MECHANICAL ENGINEERING|AMATUR TQ;BAILHONGAL DIST;BELGAVI 5911O2|PLAYING SPORTS& WATCHING MOVIES|6360782711|![image](https://user-images.githubusercontent.com/120018314/206888243-b4c84c50-282f-4dac-af62-622f332450ab.png)|
+|2 |JAGADEESH S     |105      |MECHANICAL ENGINERING |VIDYANAGAR 2ND CROSS SINDAGI:586128       | TRAVELLING & PLAYING SPORTS      |  7795443633     |![WhatsApp Image 2022-12-11 at 12 01 45 PM](https://user-images.githubusercontent.com/120018314/206890010-052a5d67-e6a9-4c90-9f4a-75c206b7d1c7.jpeg)|
+|3|RAHUL K   | 115   |  CIVIL ENGINEERING  |     |     | 9980149199    |     |
+|4  |DHRUV P     | 104    |  CHEMICAL ENGINEERING    |     |    | 9899683061   |      |
