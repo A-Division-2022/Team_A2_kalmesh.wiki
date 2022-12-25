@@ -16,7 +16,8 @@
 
 |SL NO|SUB-FUNCTIONS|MEANS-1|MEANS-2|MEANS-3|
 |-----|-------------|-------|-------|-------|
-|1| Start p| " width="50"/> Switch ||||
-|2| Ind | "50" width="| Rollers| Blades| Cylindrical weighted plates|
-|4| Transfer ng unit| Manually| |r|
-|5|| |s|
+|1|BODY ||||
+|2|PAPER INSERTING|| | | 
+|3|BLADES||||
+|4|INDICATION || ||
+|5|ENERGY SOURCE| |||
