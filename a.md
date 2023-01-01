@@ -55,4 +55,6 @@ power source,it will give dc voltage it will be given by dc pluggin adapter.
 #concept 4
 #dirgram
 |![WhatsApp Image 2023-01-01 at 18 54 05](https://user-images.githubusercontent.com/119867131/210173018-75b3b95c-2476-4aaf-8f73-12bf49eddc4b.jpg)|
-
+The paper cutting process is main part of paper and printing industries. Pneumatic paper cutting machine is very useful for small scale industries. This machine is used to cut the paper and small thickness of sheet. Solenoid valve and control timing unit is used for automation.              There are pneumatic double acting cyclinders, 5/2solenoid valve,flow control valve and timer unit is used. Compressed air from the compressor is used as force medium for this operation. The controlled air from flow control valve enters the solenoid valve.  Function of solenoid valves all of air correct time interval. In one position air enters the cylinder and pusses the piston ,so that the cutting stroke is obtained.  In the next position air enters the other side of cylinder and pusses  piston to return back,so that the releasing stroke is obtained.  Speed of cutting and releasing stroke is varied by timer control unit circuit.
+This machine is easy to maintain ,repair and easily transported. Cost is less compared to other machines. Continuous operation is possible without stopping.
+High torque cannot be obtained. Compressed air produces noise so silencer may be used.
