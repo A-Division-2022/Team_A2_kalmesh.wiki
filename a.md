@@ -42,11 +42,16 @@ mech2,it is a jockey and provide support to blade for cutting.
 power source,it will give dc voltage it will be given by dc pluggin adapter.
 
 #concept 2
+#digram
+|![WhatsApp Image 2023-01-01 at 19 00 35](https://user-images.githubusercontent.com/119867131/210172905-7495c97f-9487-4110-be55-baa46e44f84c.jpg)|
 
 
 #concept 3 
+#dirgram
+|![WhatsApp Image 2023-01-01 at 19 00 36](https://user-images.githubusercontent.com/119867131/210172938-d49db234-56dd-4523-914d-824aff086809.jpg)|
 
 
 
 #concept 4
-
+#dirgram
+|![Uploading WhatsApp Image 2023-01-01 at 18.54.05.jpg…]()|
