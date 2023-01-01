@@ -30,7 +30,6 @@
 
 # diagram
 ![image](https://user-images.githubusercontent.com/120010595/210127147-ed53aaba-fd0c-40af-a71d-b2f7054602e8.png)
-## concept2 
 this machine works by cutting  paper and uses 
 long blade,it is long blade which cuts the paper perpendicularly by moving up and down to cut the paper.
 roller,it is a old printer roller it basically push the paper forward on the board to cut the paper by blade. it is 
@@ -44,12 +43,10 @@ power source,it will give dc voltage it will be given by dc pluggin adapter.
 
 #concept 2
 
-this machine is made of wooden base,used old printer rollers connected to stepper motor   attached by belt with open drive belt mechanism  to rotate or move the paper towards to cutting blade which cuts the paper by moving to and pro motion as mentioned size in the display before cutting the paper.
 
 #concept 3 
 
-made a 3rd machine using fiber base ,printer rollers for inserting paper,circular sharp blade for cutting paper  with sound and light indications when the machine is on,off,start,stop the cutting and used battery as energy source
+
 
 #concept 4
 
-made a 2nd machine using wooden base , printer rollers for inserting paper,regular sharp blade for cutting paper  with sound and light indications when the machine is on,off,start,stop the cutting and used battery as energy source
