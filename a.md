@@ -54,4 +54,5 @@ power source,it will give dc voltage it will be given by dc pluggin adapter.
 
 #concept 4
 #dirgram
-|![Uploading WhatsApp Image 2023-01-01 at 18.54.05.jpg…]()|
+|![WhatsApp Image 2023-01-01 at 18 54 05](https://user-images.githubusercontent.com/119867131/210173018-75b3b95c-2476-4aaf-8f73-12bf49eddc4b.jpg)|
+
