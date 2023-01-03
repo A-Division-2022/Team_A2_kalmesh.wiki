@@ -23,7 +23,7 @@
 |Total|   |Datum|-1|3|6|
 
 # 4.3 Selected concept
-# Concept 3:
+# Concept 2:
 
 
 ![image](https://user-images.githubusercontent.com/120018314/210339551-0a994aaa-1025-4a4c-bb8d-720c8f96a144.png)
