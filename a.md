@@ -42,12 +42,14 @@ mech2,it is a jockey and provide support to blade for cutting.
 power source,it will give dc voltage it will be given by dc pluggin adapter.
 
 #concept 2
-#digram
+#diagram
 |![WhatsApp Image 2023-01-01 at 19 00 35](https://user-images.githubusercontent.com/119867131/210172905-7495c97f-9487-4110-be55-baa46e44f84c.jpg)|
+the concept 2 machine is made using a wooden base,used old printer rollers for moving the paper towards the blade ,blade is one side sharp attached with belt of belt drive mechanism to move the blade in sideways direction o cut the paper,it only cuts while moving one direction and not while coming back,and paper roller is also present above the machine used for storage of paper. used stepper motors for rolling printer rollers and also for belt drive used for moving the blade to cut paper.
+
 
 
 #concept 3 
-#dirgram
+#diargram
 |![WhatsApp Image 2023-01-01 at 19 00 36](https://user-images.githubusercontent.com/119867131/210172938-d49db234-56dd-4523-914d-824aff086809.jpg)|
 
 
